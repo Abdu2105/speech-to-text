@@ -14,8 +14,8 @@ class Config:
     text_column: Optional[str] = None
 
     # ── Paths ─────────────────────────────────────────────────────────────────
-    output_dir: str = "./results/wav2vec2-quran"
-    vocab_dir: str = "./vocab"
+    output_dir: str = "../results/wav2vec2-quran"
+    vocab_dir: str = "../vocab"
 
     # ── Base model ────────────────────────────────────────────────────────────
     # Multilingual XLSR model — includes Arabic in its 53-language pre-training

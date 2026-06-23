@@ -125,7 +125,7 @@ def load_and_prepare_dataset(cfg: Config) -> tuple[DatasetDict, str, str]:
     and return (dataset_dict, audio_column, text_column).
     """
     print(f"Loading dataset: {cfg.dataset_name}")
-    raw = load_dataset(cfg.dataset_name, cfg.dataset_config_name, trust_remote_code=True)
+    raw = load_dataset(cfg.dataset_name, cfg.dataset_config_name)
 
     sample_split = raw[list(raw.keys())[0]]
     audio_col, text_col = detect_columns(sample_split, cfg.audio_column, cfg.text_column)
